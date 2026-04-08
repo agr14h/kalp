@@ -1,0 +1,60 @@
+{
+  "name": "spoton-backend",
+  "version": "1.0.0",
+  "description": "Scalable backend for SpotOn - Hyper-local event ticketing platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "keywords": [
+    "events",
+    "ticketing",
+    "hyper-local",
+    "booking",
+    "backend",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "SpotOn Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.0.0",
+    "mongoose-geojson-schema": "^2.1.2",
+    "dotenv": "^16.3.1",
+    "jsonwebtoken": "^9.1.0",
+    "bcryptjs": "^2.4.3",
+    "joi": "^17.11.0",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.1.5",
+    "express-mongo-sanitize": "^2.2.0",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.1",
+    "cloudinary": "^1.40.0",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.6.2",
+    "socket.io": "^4.7.2",
+    "redis": "^4.6.11",
+    "stripe": "^14.9.0",
+    "nodemailer": "^6.9.7",
+    "express-validator": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
